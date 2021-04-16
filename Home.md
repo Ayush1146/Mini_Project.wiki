@@ -4,5 +4,5 @@ Welcome to the Mini_Project wiki!
  - Resistor is a passive two-terminal electrical component that implements electrical resistance as a circuit element. In electronic circuits, resistors are used to reduce current flow, adjust signal levels, to divide voltages, bias active elements, and terminate transmission lines, among other uses. High-power resistors that can dissipate many watts of electrical power as heat, may be used as part of motor controls, in power distribution systems, or as test loads for generators.
 
 <p align="center">
-  <img width="300" height="250" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Electronic-Axial-Lead-Resistors-Array.jpg/1280px-Electronic-Axial-Lead-Resistors-Array.jpg>
+  <img width="300" height="250" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Electronic-Axial-Lead-Resistors-Array.jpg/1280px-Electronic-Axial-Lead-Resistors-Array.jpg">
 </p>
