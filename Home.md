@@ -6,3 +6,9 @@ Welcome to the Mini_Project wiki!
 <p align="center">
   <img width="300" height="250" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Electronic-Axial-Lead-Resistors-Array.jpg/1280px-Electronic-Axial-Lead-Resistors-Array.jpg">
 </p>
+
+## Using the application
+
+- The user enters the type of the resistor which we need to test either 4 Band or 5 Band.
+- Next user enters the color char representing different color bands.
+- This returns the Resistance and Tolerance of Resistor.
